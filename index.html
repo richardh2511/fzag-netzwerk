@@ -18,10 +18,8 @@
   .canvas-wrapper::before {
     content: ''; position: absolute; inset: 0;
     background-image:
-      radial-gradient(circle at 46% 40%, rgba(40,116,196,0.04) 0%, transparent 50%),
-      linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(0,0,0,0.05) 1px, transparent 1px);
-    background-size: 100% 100%, 50px 50px, 50px 50px; z-index: 0;
+      radial-gradient(circle at 46% 40%, rgba(40,116,196,0.04) 0%, transparent 50%);
+    background-size: 100% 100%; z-index: 0;
   }
  
   svg.arrows { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; }
@@ -142,7 +140,7 @@
   <div class="group-box gov-box" style="left:155px; top:88px; width:1240px; height:320px;">
     <div class="gb-title">Staatliche Akteure</div>
   </div>
-  <div class="group-box norm-box" style="left:30px; top:460px; width:380px; height:880px;">
+  <div class="group-box norm-box" style="left:30px; top:460px; width:380px; height:1010px;">
     <div class="gb-title">Normativ / Wirtschaft</div>
   </div>
   <div class="group-box diff-box" style="left:1530px; top:460px; width:420px; height:560px;">
@@ -191,74 +189,77 @@
  
   <!-- GOV -->
   <div class="node gov" id="uvek" style="left:190px; top:130px;" data-tip="Konzession 2001–2051 · Betriebsbedingungen · SIL · Baurecht · Lärmschutz">
-    <div class="label">🏛️ UVEK / BAZL</div><div class="sub">Konzessionsgeber Bund</div>
+    <div class="label">UVEK / BAZL</div><div class="sub">Konzessionsgeber Bund</div>
   </div>
   <div class="node gov" id="parlament" style="left:190px; top:270px;" data-tip="LFG · VIL · CO₂-Gesetz · Flughafengesetz">
-    <div class="label">🏛️ Nationalrat & Ständerat</div><div class="sub">Luftfahrtgesetzgebung</div>
+    <div class="label">Nationalrat & Ständerat</div><div class="sub">Luftfahrtgesetzgebung</div>
   </div>
   <div class="node gov" id="kanton" style="left:620px; top:130px;" data-tip="Hauptaktionär 33,5% · Vetorecht Pistenänderungen · Lärmrelevante Betriebsregelung">
-    <div class="label">🏛️ Kanton Zürich</div><div class="sub">Hauptaktionär 33,5% · Vetorecht</div>
+    <div class="label">Kanton Zürich</div><div class="sub">Hauptaktionär 33,5% · Vetorecht</div>
   </div>
   <div class="node gov" id="stadt" style="left:620px; top:270px;" data-tip="Minderheitsaktionärin · Stimme im Verwaltungsrat">
-    <div class="label">🏛️ Stadt Zürich</div><div class="sub">Minderheitsaktionärin · VR</div>
+    <div class="label">Stadt Zürich</div><div class="sub">Minderheitsaktionärin · VR</div>
   </div>
   <div class="node gov" id="gerichte" style="left:1050px; top:130px;" data-tip="Gerichtliche Überprüfung auf allen 3 Ebenen · Gebührenanfechtung">
-    <div class="label">⚖️ Gerichte</div><div class="sub">Alle 3 Ebenen</div>
+    <div class="label">Gerichte</div><div class="sub">Alle 3 Ebenen</div>
   </div>
   <div class="node gov" id="gemeinden" style="left:1050px; top:270px;" data-tip="Kloten, Oberglatt, Opfikon, Rümlang, Winkel · Bauvorschriften · Zonenordnung">
-    <div class="label">🏘️ Perimetermgemeinden</div><div class="sub">Kloten, Oberglatt, Opfikon<br>Rümlang, Winkel</div>
+    <div class="label">Standortgemeinden</div><div class="sub">Kloten, Oberglatt, Opfikon<br>Rümlang, Winkel</div>
   </div>
  
   <!-- NORM — single column, lots of vertical space -->
   <div class="node norm" id="swiss" style="left:80px; top:510px;" data-tip="Home Carrier & Hauptkunde · Hub-Betrieb · Wellensystem · Strategische Abhängigkeit">
-    <div class="label">✈️ Swiss Intl Air Lines</div><div class="sub">Lufthansa Group · Home Carrier</div>
+    <div class="label">Swiss Intl Air Lines</div><div class="sub">Lufthansa Group · Home Carrier</div>
   </div>
   <div class="node norm" id="invest" style="left:80px; top:660px;" data-tip="Kapitalmarkt / Streubesitz · Renditeerwartung ↔ Gewinnausschüttung · Wertsteigerung">
-    <div class="label">💰 Private Aktionäre</div><div class="sub">Kapitalmarkt / Streubesitz</div>
+    <div class="label">Private Aktionäre</div><div class="sub">Kapitalmarkt / Streubesitz</div>
   </div>
   <div class="node norm" id="lobby" style="left:80px; top:810px;" data-tip="Lobbying für Kapazitätsausbau · Verbandspolitik auf Bundesebene">
-    <div class="label">📊 IG Landesflughäfen</div><div class="sub">Aerosuisse · Lobbying</div>
+    <div class="label">IG Landesflughäfen</div><div class="sub">Aerosuisse · Lobbying</div>
   </div>
   <div class="node norm" id="wirtschaft" style="left:80px; top:960px;" data-tip="Economiesuisse · Zürcher HK · Hotelleriesuisse · Tourismusverband · IG Air Cargo">
-    <div class="label">📊 Economiesuisse</div><div class="sub">Zürcher HK · Hotelleriesuisse<br>Tourismusverband · IG Air Cargo</div>
+    <div class="label">Economiesuisse</div><div class="sub">Zürcher HK · Hotelleriesuisse<br>Tourismusverband · IG Air Cargo</div>
   </div>
   <div class="node norm" id="proflugh" style="left:80px; top:1130px;" data-tip="Komitee Weltoffenes Zürich · IG Flughafen ZH · Abstimmungsunterstützung · Meinungsbildung">
-    <div class="label">📊 Pro Flughafen</div><div class="sub">Komitee Weltoffenes ZH<br>IG Flughafen ZH</div>
+    <div class="label">Pro Flughafen</div><div class="sub">Komitee Weltoffenes ZH<br>IG Flughafen ZH</div>
+  </div>
+  <div class="node norm" id="skyguide" style="left:80px; top:1295px;" data-tip="Staatsunternehmen · Monopol Flugsicherung CH · Slot-Koordination · Kapazitätssteuerung · Höchste Lieferantenmacht lt. Porter's Five Forces">
+    <div class="label">Skyguide</div><div class="sub">Flugsicherungsmonopol<br>Slot-Koordination</div>
   </div>
  
   <!-- DIFF -->
   <div class="node diff" id="anwohner" style="left:1570px; top:510px;" data-tip="45.000 von Lärmgrenzwerten betroffen · Politischer Druck · Einsprachen">
-    <div class="label">👥 Anwohner</div><div class="sub">45.000 lärmbelastet</div>
+    <div class="label">Anwohner</div><div class="sub">45.000 lärmbelastet</div>
   </div>
   <div class="node diff" id="schutz" style="left:1570px; top:660px;" data-tip="Schutzverband Bevölkerung · Fluglärmforum Süd · IG Nord / Region Ost">
-    <div class="label">🚫 Schutzverband</div><div class="sub">Fluglärmforum Süd<br>IG Nord / Region Ost</div>
+    <div class="label">Schutzverband</div><div class="sub">Fluglärmforum Süd<br>IG Nord / Region Ost</div>
   </div>
   <div class="node diff" id="buerger" style="left:1570px; top:820px;" data-tip="Fair in Air · Fluglärmsolidarität · Flugschneise Süd Nein · Einsprachen">
-    <div class="label">🚫 Bürgerorganisationen</div><div class="sub">Fair in Air · Fluglärmsolidarität<br>Flugschneise Süd Nein</div>
+    <div class="label">Bürgerorganisationen</div><div class="sub">Fair in Air · Fluglärmsolidarität<br>Flugschneise Süd Nein</div>
   </div>
   <div class="node diff" id="stimmvolk" style="left:1760px; top:740px;" data-tip="Volksabstimmung März 2024: 61,7% Ja Pistenverlängerung · Kreditbewilligungen">
-    <div class="label">🗳️ Stimmvolk ZH</div><div class="sub">61,7% Ja · März 2024<br>Pistenverlängerung</div>
+    <div class="label">Stimmvolk ZH</div><div class="sub">61,7% Ja · März 2024<br>Pistenverlängerung</div>
   </div>
   <div class="node diff" id="medien" style="left:1760px; top:550px;" data-tip="Regional, national, international · Öffentlichkeitsdruck · Meinungsbildung">
-    <div class="label">📰 Medien</div><div class="sub">Regional · National<br>International</div>
+    <div class="label">Medien</div><div class="sub">Regional · National<br>International</div>
   </div>
  
   <!-- TRANS -->
   <div class="node trans" id="gaststaaten" style="left:530px; top:1440px;" data-tip="Indien (Noida-Konzession bis 2061) · Brasilien (Florianópolis bis 2047, Vitória/Macaé bis 2049, Natal 30J) · Chile (Antofagasta bis 2026, Iquique bis ~2041) · Curaçao (TSA bis 2033) · Kolumbien (Bogotá TSA)">
-    <div class="label">🏛️ Gaststaaten-Regierungen</div><div class="sub">Indien · Brasilien · Chile<br>Kolumbien · Curaçao</div>
+    <div class="label">Gaststaaten-Regierungen</div><div class="sub">Indien · Brasilien · Chile<br>Kolumbien · Curaçao</div>
   </div>
   <div class="node trans" id="konkurrenten" style="left:1250px; top:1440px;" data-tip="Vinci (Frankreich) · Fraport · ADP · AENA · Changi Airport Group · Andere internationale Betreibergesellschaften">
-    <div class="label">⚔️ Internationale Konkurrenten</div><div class="sub">Vinci · Fraport · ADP<br>AENA · Changi</div>
+    <div class="label">Internationale Konkurrenten</div><div class="sub">Vinci · Fraport · ADP<br>AENA · Changi</div>
   </div>
  
   <div class="node trans" id="de" style="left:530px; top:1660px;" data-tip="220. DVO: Mo–Fr 21:00–7:00 · Sa/So 20:00–9:00 · Einseitige Anflugbeschränkungen">
-    <div class="label">🇩🇪 BRD</div><div class="sub">220. DVO: Mo–Fr 21–07<br>Sa/So 20–09</div>
+    <div class="label">BRD</div><div class="sub">220. DVO: Mo–Fr 21–07<br>Sa/So 20–09</div>
   </div>
   <div class="node trans" id="icao" style="left:820px; top:1660px;" data-tip="Chicagoer Abkommen · CORSIA · Lärmstandards">
-    <div class="label">🌍 ICAO</div><div class="sub">Chicagoer Abkommen<br>Sicherheit & Umwelt</div>
+    <div class="label">ICAO</div><div class="sub">Chicagoer Abkommen<br>Sicherheit & Umwelt</div>
   </div>
   <div class="node trans" id="easa" style="left:1100px; top:1660px;" data-tip="EU-Luftfahrtrecht · Flugsicherheit · EU-Bodenabfertigung · Gebührenrichtlinie">
-    <div class="label">🌍 EASA / EU-Kommission</div><div class="sub">EU-Luftfahrtrecht<br>Bodenabfertigung · Gebühren</div>
+    <div class="label">EASA / EU-Kommission</div><div class="sub">EU-Luftfahrtrecht<br>Bodenabfertigung · Gebühren</div>
   </div>
  
   <div class="tooltip" id="tooltip">
@@ -341,6 +342,7 @@ document.addEventListener('DOMContentLoaded', () => {
  
     // NORM inter (dashed)
     { src:'lobby', tgt:'swiss', label:'Verbandspolitik', color:'#3a6a3a', marker:'ah-inter', d:1, lp:0.5, lpp:16 },
+    { src:'skyguide', tgt:'m-hub', label:'Flugsicherungsmonopol\nSlot-Koordination & Kapazität', color:'#50a050', marker:'ah-norm', lp:0.38, lpp:-22 },
  
     // ═══ DIFF → Motor ═══
     // Anwohner: Druck auf Betriebszeiten = Hub-Kapazität
